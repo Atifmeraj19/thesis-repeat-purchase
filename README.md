@@ -10,9 +10,9 @@ The raw file is not included here.
 
 ## How to run
 Run the notebooks in this order:
-1. Thesis_Data_Cleaning.ipynb — cleaning and the one-hour reversal rule
+1. Thesis_Data_Cleaning.ipynb - cleaning and the one-hour reversal rule
 2. Thesis_Feature_Engineering.ipynb - cut-off date, RFM features, K-Means segmentation
-3. Thesis_Modelling.ipynb — the three models, cross-validation, SHAP, lift, t-test
+3. Thesis_Modelling.ipynb - the three models, cross-validation, SHAP, lift, t-test
 
 ## Requirements
 pandas, numpy, scikit-learn, xgboost, shap, matplotlib, joblib, scipy
